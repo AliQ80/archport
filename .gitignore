@@ -1,0 +1,29 @@
+# Package build artifacts
+*.pkg.tar.zst
+*.tar.gz
+*.tar.xz
+*.tar.bz2
+*.tar
+*.log
+
+# Temporary files
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Build folders
+pkg/
+src/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Shell history dumps
+*.history
+
+# editor-specific
+.vscode/
+.idea/
+
